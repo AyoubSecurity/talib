@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/USERNAME/talib/releases/latest"><img src="assets/download.png" alt="Download APK" height="56"></a>
+  <a href="https://github.com/AyoubSecurity/talib/releases/latest"><img src="assets/download.png" alt="Download APK" height="56"></a>
   &nbsp;
   <a href="https://t.me/talibapp"><img src="assets/telegram.png" alt="Telegram" height="56"></a>
 </p>
@@ -21,13 +21,11 @@
 
 ---
 
-# 🇬🇧 English
-
 ## What is Talib?
 
-**Talib** (طالب — "student") is a free app for students of knowledge. Read your PDF books, study Tafsir, browse Hadith and keep your daily Adhkar — all in a clean, comfortable design that is easy on the eyes.
+**Talib** (طالب — "student") is a suitable space and environment built for islamic-knowledge seekers. Read and navigate through your PDF books, study Tafsir, browse through the Hadiths main sources and keep your daily Adhkar — all in a suitable fancy design that suits such a thing as Islamic-scholarship.
 
-No account. No ads. Your library stays on your phone.
+The app is add-free, made as a daily-use tool.
 
 <p align="center">
   <img src="assets/showcase.png" alt="Talib screenshots" width="100%">
@@ -76,13 +74,10 @@ News, updates and feedback: **[t.me/talibapp](https://t.me/talibapp)**
 
 <div dir="rtl">
 
-# 🇸🇦 العربية
+## ما هي منصة «طالب»؟
 
-## ما هو «طالب»؟
-
-**طالب** تطبيق مجاني لطلاب العلم. اقرأ كتبك بصيغة PDF، وادرس التفسير، وتصفّح الحديث، وحافظ على أذكارك اليومية — بتصميم هادئ مريح للعين.
-
-بلا حساب. بلا إعلانات. مكتبتك تبقى على هاتفك.
+**طالب** تطبيق مجاني موجه لطلاب العلم يوفر محيط ملائم بتصميم فاخر يليق بقدسية هذا العلم و كذلك بميزات تهدف لتسهيل الإستخدام اليومي. إجعل كتبك مرتبة بمكان واحد بدون ضياع نقطة التوقف السابقة ، وادرس أشهر تفاسير أعلام المسلمين ، وتصفّح كتب الحديث المشهورة ، 
+بلا حساب. بلا إعلانات. تحصل على مكتبتك الخاصة على هاتفك.
 
 <p align="center">
   <img src="assets/showcase.png" alt="لقطات من التطبيق" width="100%">
@@ -91,9 +86,9 @@ News, updates and feedback: **[t.me/talibapp](https://t.me/talibapp)**
 ## المميزات
 
 **📚 المكتبة**
-- أضف كتبك بصيغة PDF وتصفّحها بأغلفة جميلة.
+- أضف كتبك بصيغة PDF وتصفّحها بأغلفتها.
 - اجمع الكتب في مجموعات بسحب كتاب فوق آخر.
-- قارئ سلس بتكبير بإصبعين، ويتذكّر صفحتك، مع مقبض تمرير سريع.
+- فلاتر للقراءة الليلية غير متعبة للعين ولغيرها بتكبير بإصبعين، ويتذكّر صفحتك، مع مقبض تمرير سريع.
 - احفظ الصفحات وأضف ملاحظات قصيرة.
 
 **📖 التفسير**
@@ -102,7 +97,7 @@ News, updates and feedback: **[t.me/talibapp](https://t.me/talibapp)**
 - يتذكّر موضع توقفك، ويعمل دون إنترنت بعد التنزيل.
 
 **🕋 الحديث**
-- البخاري، مسلم، أبو داود، الترمذي، النسائي، ابن ماجه، الموطأ، أحمد، الدارمي، رياض الصالحين، بلوغ المرام، والأدب المفرد.
+- صحيح البخاري، صحيح مسلم، سنن أبو داود، سنن الترمذي، سنن النسائي، سنن ابن ماجه، موطأ الإمام مالك، مسند الإمام أحمد لكن غير مكتمل، سنن الدارمي، رياض الصالحين، بلوغ المرام، والأدب المفرد.
 - نزّل كل كتاب مرة واحدة ثم ابحث فيه فورًا دون إنترنت.
 - احفظ الأحاديث المفضلة وانسخها بلمسة واحدة.
 
@@ -119,13 +114,14 @@ News, updates and feedback: **[t.me/talibapp](https://t.me/talibapp)**
 1. اضغط **تحميل التطبيق** أعلاه ونزّل أحدث ملف من *Releases*.
 2. افتح الملف على هاتفك.
 3. عند الطلب، اسمح بالتثبيت من هذا المصدر.
-4. انتهى — بارك الله فيك!
 
 > يتطلب أندرويد 7.0 أو أحدث. الإنترنت مطلوب فقط لتنزيل كتب التفسير والحديث.
 
-## انضم إلى المجتمع
+## انضم إلى المجتمع لمعرفة أي إخبار وتلقي كل إشعار يخص التطبيق :
 
 الأخبار والتحديثات والملاحظات: **[t.me/talibapp](https://t.me/talibapp)**
+
+وفقنا الله وإياكم , وتقبل منا ومنكم , والحمد لله رب  العالمين.
 
 </div>
 
